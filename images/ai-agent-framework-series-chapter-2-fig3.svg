@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#f7f8fa"/>
+  <text x="80" y="90" font-family="Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#1f2937">run() 与最小循环骨架</text>
+  <text x="80" y="135" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#6b7280">第 2 章只立住单步执行与退出条件，第 4 章再扩展完整 Loop</text>
+
+  <rect x="170" y="220" width="220" height="110" rx="20" fill="#ffffff" stroke="#2563eb" stroke-width="4"/>
+  <text x="240" y="287" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1e3a8a">Input</text>
+
+  <rect x="470" y="220" width="220" height="110" rx="20" fill="#ffffff" stroke="#2563eb" stroke-width="4"/>
+  <text x="522" y="287" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1e3a8a">build messages</text>
+
+  <rect x="770" y="220" width="220" height="110" rx="20" fill="#ffffff" stroke="#2563eb" stroke-width="4"/>
+  <text x="843" y="287" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1e3a8a">step()</text>
+
+  <rect x="1070" y="220" width="220" height="110" rx="20" fill="#ffffff" stroke="#2563eb" stroke-width="4"/>
+  <text x="1148" y="287" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1e3a8a">Output</text>
+
+  <line x1="390" y1="275" x2="470" y2="275" stroke="#2563eb" stroke-width="5" marker-end="url(#arrow3)"/>
+  <line x1="690" y1="275" x2="770" y2="275" stroke="#2563eb" stroke-width="5" marker-end="url(#arrow3)"/>
+  <line x1="990" y1="275" x2="1070" y2="275" stroke="#2563eb" stroke-width="5" marker-end="url(#arrow3)"/>
+
+  <rect x="590" y="470" width="520" height="240" rx="24" fill="#ffffff" stroke="#0f766e" stroke-width="4"/>
+  <text x="650" y="530" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#0f766e">run_loop()</text>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#1f2937">
+    <text x="650" y="590">while not state.done:</text>
+    <text x="690" y="630">result = step(state)</text>
+  </g>
+
+  <rect x="180" y="520" width="260" height="140" rx="22" fill="#fef2f2" stroke="#ef4444" stroke-width="4"/>
+  <text x="235" y="575" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#991b1b">退出条件</text>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#7f1d1d">
+    <text x="215" y="620">done / max_steps</text>
+    <text x="215" y="650">empty result / error</text>
+  </g>
+
+  <line x1="880" y1="330" x2="880" y2="470" stroke="#0f766e" stroke-width="5" marker-end="url(#arrow4)"/>
+  <line x1="590" y1="590" x2="440" y2="590" stroke="#ef4444" stroke-width="4" marker-end="url(#arrow5)"/>
+
+  <defs>
+    <marker id="arrow3" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow4" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arrow5" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#ef4444"/>
+    </marker>
+  </defs>
+</svg>

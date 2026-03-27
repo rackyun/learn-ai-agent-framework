@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#f7f8fa"/>
+  <text x="80" y="90" font-family="Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#1f2937">第 2 章最小边界图</text>
+  <text x="80" y="135" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#6b7280">这一章只验证最小闭环，不验证完整产品</text>
+
+  <rect x="140" y="250" width="1240" height="280" rx="28" fill="#ffffff" stroke="#2563eb" stroke-width="4"/>
+  <text x="200" y="215" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#2563eb">当前范围</text>
+
+  <rect x="190" y="320" width="220" height="140" rx="20" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+  <text x="250" y="392" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1e3a8a">CLI Input</text>
+
+  <rect x="490" y="320" width="220" height="140" rx="20" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+  <text x="560" y="392" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1e3a8a">Messages</text>
+
+  <rect x="790" y="320" width="220" height="140" rx="20" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+  <text x="838" y="392" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1e3a8a">LLM Client</text>
+
+  <rect x="1090" y="320" width="220" height="140" rx="20" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+  <text x="1165" y="392" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1e3a8a">Output</text>
+
+  <line x1="410" y1="390" x2="490" y2="390" stroke="#2563eb" stroke-width="5" marker-end="url(#arrow)"/>
+  <line x1="710" y1="390" x2="790" y2="390" stroke="#2563eb" stroke-width="5" marker-end="url(#arrow)"/>
+  <line x1="1010" y1="390" x2="1090" y2="390" stroke="#2563eb" stroke-width="5" marker-end="url(#arrow)"/>
+
+  <text x="140" y="620" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#9ca3af">暂不实现</text>
+  <g fill="#e5e7eb" stroke="#cbd5e1" stroke-width="2">
+    <rect x="140" y="660" width="180" height="84" rx="18"/>
+    <rect x="350" y="660" width="180" height="84" rx="18"/>
+    <rect x="560" y="660" width="180" height="84" rx="18"/>
+    <rect x="770" y="660" width="180" height="84" rx="18"/>
+    <rect x="980" y="660" width="180" height="84" rx="18"/>
+  </g>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#6b7280">
+    <text x="200" y="712">Tools</text>
+    <text x="400" y="712">Memory</text>
+    <text x="617" y="712">Planner</text>
+    <text x="810" y="712">Multi-Agent</text>
+    <text x="1048" y="712">UI</text>
+  </g>
+
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+</svg>

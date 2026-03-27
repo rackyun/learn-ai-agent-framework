@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="560" viewBox="0 0 1400 560">
+  <rect width="1400" height="560" fill="#F8FAFB"/>
+
+  <g stroke="#EEF2F5" stroke-width="1">
+    <path d="M40 0V560"/><path d="M80 0V560"/><path d="M120 0V560"/><path d="M160 0V560"/><path d="M200 0V560"/><path d="M240 0V560"/><path d="M280 0V560"/><path d="M320 0V560"/><path d="M360 0V560"/><path d="M400 0V560"/><path d="M440 0V560"/><path d="M480 0V560"/><path d="M520 0V560"/><path d="M560 0V560"/><path d="M600 0V560"/><path d="M640 0V560"/><path d="M680 0V560"/><path d="M720 0V560"/><path d="M760 0V560"/><path d="M800 0V560"/><path d="M840 0V560"/><path d="M880 0V560"/><path d="M920 0V560"/><path d="M960 0V560"/><path d="M1000 0V560"/><path d="M1040 0V560"/><path d="M1080 0V560"/><path d="M1120 0V560"/><path d="M1160 0V560"/><path d="M1200 0V560"/><path d="M1240 0V560"/><path d="M1280 0V560"/><path d="M1320 0V560"/><path d="M1360 0V560"/>
+    <path d="M0 40H1400"/><path d="M0 80H1400"/><path d="M0 120H1400"/><path d="M0 160H1400"/><path d="M0 200H1400"/><path d="M0 240H1400"/><path d="M0 280H1400"/><path d="M0 320H1400"/><path d="M0 360H1400"/><path d="M0 400H1400"/><path d="M0 440H1400"/><path d="M0 480H1400"/><path d="M0 520H1400"/>
+  </g>
+
+  <rect x="70" y="70" width="220" height="42" rx="12" fill="#F2F6F8" stroke="#5B6B7A" stroke-width="2"/>
+  <text x="92" y="97" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="22" fill="#5B6B7A">AI Agent 框架 / 第 2 章</text>
+
+  <text x="70" y="190" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="70" font-weight="700" fill="#22313F">最小可运行</text>
+  <text x="70" y="276" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="70" font-weight="700" fill="#22313F">内核</text>
+  <text x="70" y="354" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="34" fill="#6E8396">模型、消息与执行入口</text>
+  <line x1="70" y1="406" x2="372" y2="406" stroke="#5B6B7A" stroke-width="3"/>
+  <text x="70" y="440" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="26" fill="#5B6B7A">从输入到执行闭环的第一块骨架</text>
+
+  <rect x="690" y="105" width="620" height="350" rx="28" fill="#FCFDFD" stroke="#5B6B7A" stroke-width="4"/>
+  <text x="716" y="142" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="26" font-weight="600" fill="#22313F">最小可运行内核 / Runtime</text>
+  <line x1="712" y1="165" x2="1288" y2="165" stroke="#DCE4EA" stroke-width="2"/>
+  <line x1="712" y1="429" x2="1288" y2="429" stroke="#DCE4EA" stroke-width="2"/>
+
+  <rect x="738" y="200" width="170" height="62" rx="14" fill="#F3F7FA" stroke="#8FA1B3" stroke-width="2"/>
+  <rect x="752" y="214" width="170" height="62" rx="14" fill="#F3F7FA" stroke="#8FA1B3" stroke-width="2"/>
+  <rect x="766" y="228" width="170" height="62" rx="14" fill="#F3F7FA" stroke="#8FA1B3" stroke-width="2"/>
+  <text x="786" y="252" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="18" fill="#22313F">system</text>
+  <text x="800" y="266" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="18" fill="#22313F">user</text>
+  <text x="814" y="280" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="18" fill="#22313F">assistant</text>
+  <text x="770" y="334" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="28" font-weight="600" fill="#22313F">消息</text>
+
+  <rect x="938" y="240" width="150" height="82" rx="18" fill="#EEF4F7" stroke="#5B6B7A" stroke-width="3"/>
+  <text x="972" y="291" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="34" font-weight="700" fill="#22313F">run()</text>
+  <text x="965" y="355" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="28" font-weight="600" fill="#22313F">执行入口</text>
+
+  <rect x="1130" y="198" width="134" height="68" rx="18" fill="#F1F6FA" stroke="#5B6B7A" stroke-width="3"/>
+  <text x="1164" y="242" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="34" font-weight="700" fill="#22313F">LLM</text>
+  <text x="1163" y="334" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="28" font-weight="600" fill="#22313F">模型</text>
+
+  <rect x="1126" y="330" width="140" height="66" rx="18" fill="#F7FAFC" stroke="#8FA1B3" stroke-width="3"/>
+  <text x="1168" y="372" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="28" font-weight="600" fill="#22313F">输出</text>
+
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+
+  <line x1="936" y1="259" x2="938" y2="280" stroke="#5B6B7A" stroke-width="0"/>
+
+  <line x1="922" y1="259" x2="938" y2="281" stroke="#5B6B7A" stroke-width="4"/>
+  <polygon points="928,272 938,281 924,283" fill="#5B6B7A"/>
+  <line x1="1088" y1="281" x2="1130" y2="232" stroke="#5B6B7A" stroke-width="4"/>
+  <polygon points="1129,232 1117,235 1124,245" fill="#5B6B7A"/>
+  <line x1="1197" y1="266" x2="1197" y2="330" stroke="#5B6B7A" stroke-width="4"/>
+  <polygon points="1191,320 1197,330 1203,320" fill="#5B6B7A"/>
+  <line x1="1126" y1="363" x2="810" y2="363" stroke="#8FA1B3" stroke-width="4"/>
+  <line x1="810" y1="363" x2="810" y2="302" stroke="#8FA1B3" stroke-width="4"/>
+  <polygon points="804,312 810,302 816,312" fill="#8FA1B3"/>
+
+  <rect x="1178" y="120" width="104" height="36" rx="10" fill="#F4F7F9" stroke="#8FA1B3" stroke-width="2"/>
+  <text x="1195" y="143" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif" font-size="16" fill="#5B6B7A">stop / done</text>
+</svg>
